@@ -25,16 +25,22 @@ class_names = [
 
 @app.route("/")
 def home():
-    return {
+    return jsonify({
         "message": "DermaVision Backend Running",
         "model": "Loaded Successfully"
-    }
+    })
 
 @app.route("/predict", methods=["POST"])
 def predict():
 
+    if "image" not in request.files:
+        return jsonify({
+            "error": "No image uploaded"
+        }), 400
+
     file = request.files["image"]
 
+    # Process image
     img = Image.open(file)
     img = img.convert("RGB")
     img = img.resize((224, 224))
@@ -42,20 +48,30 @@ def predict():
     img_array = np.array(img)
     img_array = np.expand_dims(img_array, axis=0)
 
+    # Predict
     prediction = model.predict(img_array)
 
     print("\n===== RAW PREDICTION =====")
-    print(prediction)
 
     for i, cls in enumerate(class_names):
         print(f"{cls}: {prediction[0][i]:.6f}")
 
-    predicted_class = class_names[np.argmax(prediction)]
-    confidence = float(np.max(prediction) * 100)
+    scores = prediction[0] * 100
+
+    # Top 3 predictions
+    top3_idx = np.argsort(scores)[::-1][:3]
+
+    top_predictions = []
+
+    for idx in top3_idx:
+        top_predictions.append({
+            "disease": class_names[idx],
+            "confidence": round(float(scores[idx]), 2)
+        })
 
     return jsonify({
-        "disease": predicted_class,
-        "confidence": round(confidence, 2)
+        "prediction": top_predictions[0],
+        "top_predictions": top_predictions
     })
 
 if __name__ == "__main__":
