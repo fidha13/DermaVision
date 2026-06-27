@@ -4,6 +4,7 @@ import {
   ShieldCheck,
   BookOpen,
 } from "lucide-react";
+import "../styles/Features.css";
 
 function Features() {
   const features = [

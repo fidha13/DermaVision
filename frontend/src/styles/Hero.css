@@ -1,0 +1,119 @@
+/* ================= HERO ================= */
+
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  min-height:85vh;
+  padding:80px;
+  background:linear-gradient(
+    135deg,
+    #fff5f7,
+    #ffffff
+  );
+}
+
+.hero-content{
+  max-width:600px;
+}
+
+.hero-badge{
+  display:inline-block;
+  padding:8px 18px;
+  border-radius:30px;
+  background:#fff0f4;
+  color:#ff3f6c;
+  font-size:14px;
+  font-weight:600;
+  margin-bottom:20px;
+}
+
+.hero-content h1{
+  font-size:64px;
+  line-height:1.1;
+  color:#111827;
+  margin-bottom:20px;
+}
+
+.hero-content p{
+  font-size:20px;
+  line-height:1.8;
+  color:#6b7280;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:15px;
+  margin-top:30px;
+}
+
+.primary-btn{
+  background:#ff3f6c;
+  color:white;
+  border:none;
+  padding:16px 30px;
+  border-radius:14px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.primary-btn:hover{
+  background:#e7335d;
+}
+
+.secondary-btn{
+  background:white;
+  color:#ff3f6c;
+  border:1px solid #ffd3df;
+  padding:16px 30px;
+  border-radius:14px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.secondary-btn:hover{
+  background:#fff5f7;
+}
+
+/* ================= HERO VISUAL ================= */
+
+.hero-image{
+  position:relative;
+  width:400px;
+  height:400px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.scan-circle{
+  position:absolute;
+  width:320px;
+  height:320px;
+  border:2px solid #ffd3df;
+  border-radius:50%;
+}
+
+.scan-circle.small{
+  width:220px;
+  height:220px;
+}
+
+.scan-card{
+  width:170px;
+  height:170px;
+  border-radius:50%;
+  background:linear-gradient(
+    135deg,
+    #ff3f6c,
+    #ff7aa2
+  );
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  box-shadow:0 20px 40px rgba(255,63,108,0.25);
+}
+
+.scan-card span{
+  font-size:72px;
+}

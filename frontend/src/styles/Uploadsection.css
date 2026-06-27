@@ -1,0 +1,98 @@
+/* ================= UPLOAD ================= */
+
+.upload-section{
+  padding:80px 20px;
+  background:#fafafa;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.upload-section h2{
+  font-size:52px;
+  margin-bottom:25px;
+  color:#111827;
+}
+
+.upload-card{
+  width:500px;
+  background:white;
+  padding:35px;
+  border-radius:24px;
+  box-shadow:0 10px 40px rgba(255,63,108,0.08);
+  text-align:center;
+}
+
+.upload-card input{
+  margin-bottom:20px;
+}
+
+.preview-image{
+  width:280px;
+  height:280px;
+  object-fit:cover;
+  border-radius:18px;
+  margin:20px auto;
+  display:block;
+}
+
+.upload-card button{
+  width:100%;
+  padding:16px;
+  border:none;
+  border-radius:14px;
+  background:#ff3f6c;
+  color:white;
+  font-size:18px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.upload-card button:hover{
+  background:#e7335d;
+}
+
+/* ================= RESULT ================= */
+
+.result-card{
+  margin-top:25px;
+  padding:25px;
+  border-radius:18px;
+  background:#fff5f7;
+  border:1px solid #ffd6e2;
+  text-align:left;
+}
+
+.result-card h3{
+  color:#ff3f6c;
+  margin-bottom:15px;
+}
+
+.result-card h4{
+  margin-top:20px;
+  margin-bottom:10px;
+  color:#111827;
+}
+
+.result-card ul{
+  padding-left:20px;
+}
+
+.result-card li{
+  margin-bottom:8px;
+}
+
+/* ================= DISEASE INFO ================= */
+
+.disease-info-card{
+  margin-top:20px;
+  padding:20px;
+  border-radius:16px;
+  background:white;
+  border:1px solid #ffd6e2;
+}
+
+.disease-info-card h4{
+  color:#ff3f6c;
+  margin-bottom:12px;
+}

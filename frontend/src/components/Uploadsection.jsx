@@ -2,7 +2,7 @@ import { useState } from "react";
 import axios from "axios";
 import diseaseInfo from "../data/diseaseInfo";
 import productRecommendations from "../data/productRecommendations";
-
+import "../styles/UploadSection.css";
 function UploadSection() {
   const [image, setImage] = useState(null);
   const [file, setFile] = useState(null);
